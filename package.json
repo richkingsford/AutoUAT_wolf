@@ -1,0 +1,25 @@
+{
+  "name": "autouat_wolf",
+  "version": "1.0.0",
+  "description": "start",
+  "main": "index.js",
+  "scripts": {
+    "daily": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File ./daily.ps1",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/richkingsford/AutoUAT_wolf.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/richkingsford/AutoUAT_wolf/issues"
+  },
+  "homepage": "https://github.com/richkingsford/AutoUAT_wolf#readme",
+  "dependencies": {
+    "openclaw": "^2026.5.7"
+  }
+}
